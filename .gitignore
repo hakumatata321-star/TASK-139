@@ -1,0 +1,10 @@
+node_modules/
+**/node_modules/
+repo/ios/build/
+repo/ios/.build/
+.DS_Store
+*.xcuserstate
+xcuserdata/
+.env
+.env.local
+DerivedData/

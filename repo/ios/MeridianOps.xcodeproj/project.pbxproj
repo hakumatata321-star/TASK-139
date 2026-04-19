@@ -1,0 +1,1075 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA000101 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000001 /* AppDelegate.swift */; };
+		AA000102 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000002 /* SceneDelegate.swift */; };
+		AA000103 /* AppCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000003 /* AppCoordinator.swift */; };
+		AA000104 /* AuthCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000004 /* AuthCoordinator.swift */; };
+		AA002050 /* AnalyticsCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000050 /* AnalyticsCoordinator.swift */; };
+		AA002052 /* ClockInCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000052 /* ClockInCoordinator.swift */; };
+		AA002053 /* ProcurementCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000053 /* ProcurementCoordinator.swift */; };
+		AA002054 /* TrainingCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000054 /* TrainingCoordinator.swift */; };
+		AA002060 /* HashingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000060 /* HashingService.swift */; };
+		AA002061 /* CryptoService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000061 /* CryptoService.swift */; };
+		AA002062 /* GeofenceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000062 /* GeofenceService.swift */; };
+		AA002063 /* IPValidationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000063 /* IPValidationService.swift */; };
+		AA002064 /* TimeDriftService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000064 /* TimeDriftService.swift */; };
+		AA002065 /* TaggingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000065 /* TaggingService.swift */; };
+		AA002066 /* BackgroundTaskManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000066 /* BackgroundTaskManager.swift */; };
+		AA002067 /* AuditLogService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000067 /* AuditLogService.swift */; };
+		AA002068 /* BiometricService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000068 /* BiometricService.swift */; };
+		AA002069 /* DeviceFingerprintService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000069 /* DeviceFingerprintService.swift */; };
+		AA002070 /* KeychainService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000070 /* KeychainService.swift */; };
+		AA002071 /* RealmManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000071 /* RealmManager.swift */; };
+		AA002072 /* BCryptService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000072 /* BCryptService.swift */; };
+		AA000106 /* AuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000006 /* AuthService.swift */; };
+		AA000111 /* SecurityQuestionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000011 /* SecurityQuestionService.swift */; };
+		AA000114 /* SettlementService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000014 /* SettlementService.swift */; };
+		AA002081 /* AnalyticsEventService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000081 /* AnalyticsEventService.swift */; };
+		AA002082 /* BackupService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000082 /* BackupService.swift */; };
+		AA002083 /* CSVExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000083 /* CSVExporter.swift */; };
+		AA002084 /* CSVImporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000084 /* CSVImporter.swift */; };
+		AA002085 /* DataDeletionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000085 /* DataDeletionService.swift */; };
+		AA002086 /* FileManagerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000086 /* FileManagerService.swift */; };
+		AA002087 /* ImportValidator.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000087 /* ImportValidator.swift */; };
+		AA002088 /* RestoreService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000088 /* RestoreService.swift */; };
+		AA002089 /* StepUpValidator.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000089 /* StepUpValidator.swift */; };
+		AA0020B0 /* AnalyticsEventRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000B0 /* AnalyticsEventRepository.swift */; };
+		AA0020B1 /* ClockInRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000B1 /* ClockInRepository.swift */; };
+		AA0020B2 /* CourseRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000B2 /* CourseRepository.swift */; };
+		AA0020B3 /* PurchaseOrderRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000B3 /* PurchaseOrderRepository.swift */; };
+		AA0020B4 /* ReceivingRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000B4 /* ReceivingRepository.swift */; };
+		AA0020B5 /* ReturnRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000B5 /* ReturnRepository.swift */; };
+		AA0020B6 /* SupplierRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000B6 /* SupplierRepository.swift */; };
+		AA000123 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000023 /* User.swift */; };
+		AA000126 /* AuditEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000026 /* AuditEntry.swift */; };
+		AA000128 /* Site.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000028 /* Site.swift */; };
+		AA002090 /* AnalyticsEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000090 /* AnalyticsEvent.swift */; };
+		AA002091 /* BackupManifest.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000091 /* BackupManifest.swift */; };
+		AA002092 /* Chapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000092 /* Chapter.swift */; };
+		AA002093 /* ClockIn.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000093 /* ClockIn.swift */; };
+		AA002094 /* Course.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000094 /* Course.swift */; };
+		AA002095 /* CourseVersion.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000095 /* CourseVersion.swift */; };
+		AA002096 /* CreditMemo.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000096 /* CreditMemo.swift */; };
+		AA002097 /* IPAllowlistEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000097 /* IPAllowlistEntry.swift */; };
+		AA002098 /* POLineItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000098 /* POLineItem.swift */; };
+		AA002099 /* PurchaseOrder.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000099 /* PurchaseOrder.swift */; };
+		AA0020A0 /* PurchaseReturn.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000A0 /* PurchaseReturn.swift */; };
+		AA0020A1 /* PurchasingPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000A1 /* PurchasingPlan.swift */; };
+		AA0020A2 /* ReceivingRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000A2 /* ReceivingRecord.swift */; };
+		AA0020A3 /* Resource.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000A3 /* Resource.swift */; };
+		AA0020A4 /* ResourceProgress.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000A4 /* ResourceProgress.swift */; };
+		AA0020A5 /* SecurityQuestion.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000A5 /* SecurityQuestion.swift */; };
+		AA0020A6 /* Session.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000A6 /* Session.swift */; };
+		AA0020A7 /* SettlementRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000A7 /* SettlementRecord.swift */; };
+		AA0020A8 /* Supplier.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000A8 /* Supplier.swift */; };
+		AA0020A9 /* SystemConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000A9 /* SystemConfig.swift */; };
+		AA0020AA /* TagDefinition.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000AA /* TagDefinition.swift */; };
+		AA0020C0 /* EmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000C0 /* EmptyStateView.swift */; };
+		AA0020C1 /* ErrorBannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000C1 /* ErrorBannerView.swift */; };
+		AA0020C2 /* LoadingOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000C2 /* LoadingOverlayView.swift */; };
+		AA0020C3 /* MeridianNavigationController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000C3 /* MeridianNavigationController.swift */; };
+		AA0020C4 /* RiskBadgeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000C4 /* RiskBadgeView.swift */; };
+		AA0020C5 /* StepUpAlertController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000C5 /* StepUpAlertController.swift */; };
+		AA0020C6 /* TagFilterBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000C6 /* TagFilterBar.swift */; };
+		AA0020D0 /* ForgotPasswordViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000D0 /* ForgotPasswordViewController.swift */; };
+		AA0020D1 /* LoginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000D1 /* LoginViewController.swift */; };
+		AA0020D2 /* RegisterViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000D2 /* RegisterViewController.swift */; };
+		AA0020D3 /* SplashViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000D3 /* SplashViewController.swift */; };
+		AA0020D4 /* DashboardViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000D4 /* DashboardViewController.swift */; };
+		AA0020D5 /* ClockInHistoryViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000D5 /* ClockInHistoryViewController.swift */; };
+		AA0020D6 /* ClockInViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000D6 /* ClockInViewController.swift */; };
+		AA0020D7 /* ReviewQueueViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000D7 /* ReviewQueueViewController.swift */; };
+		AA0020D8 /* PODetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000D8 /* PODetailViewController.swift */; };
+		AA0020D9 /* POListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000D9 /* POListViewController.swift */; };
+		AA0020DA /* SupplierDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000DA /* SupplierDetailViewController.swift */; };
+		AA0020DB /* SupplierListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000DB /* SupplierListViewController.swift */; };
+		AA0020DC /* SettingsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000DC /* SettingsViewController.swift */; };
+		AA0020DD /* UserManagementViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000DD /* UserManagementViewController.swift */; };
+		AA0020DE /* CourseDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000DE /* CourseDetailViewController.swift */; };
+		AA0020DF /* CourseEditorViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000DF /* CourseEditorViewController.swift */; };
+		AA0020E0 /* CourseListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000E0 /* CourseListViewController.swift */; };
+		AA0020E1 /* DashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000E1 /* DashboardViewModel.swift */; };
+		AA0020E2 /* ForgotPasswordViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000E2 /* ForgotPasswordViewModel.swift */; };
+		AA0020E3 /* LoginViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000E3 /* LoginViewModel.swift */; };
+		AA0020E4 /* RegisterViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000E4 /* RegisterViewModel.swift */; };
+		AA0020E5 /* ClockInViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000E5 /* ClockInViewModel.swift */; };
+		AA0020E6 /* ReviewQueueViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000E6 /* ReviewQueueViewModel.swift */; };
+		AA0020E7 /* POListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000E7 /* POListViewModel.swift */; };
+		AA0020E8 /* SupplierListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000E8 /* SupplierListViewModel.swift */; };
+		AA0020E9 /* CourseDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000E9 /* CourseDetailViewModel.swift */; };
+		AA0020EA /* CourseEditorViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000EA /* CourseEditorViewModel.swift */; };
+		AA0020EB /* CourseListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000EB /* CourseListViewModel.swift */; };
+		AA000201 /* AuthServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000051 /* AuthServiceTests.swift */; };
+		AA0030F0 /* CourseMetricsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000F0 /* CourseMetricsViewController.swift */; };
+		AA0030F1 /* ClockInDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000F1 /* ClockInDetailViewController.swift */; };
+		AA0030F2 /* ReceivingViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000F2 /* ReceivingViewController.swift */; };
+		AA0030F3 /* ReturnsListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000F3 /* ReturnsListViewController.swift */; };
+		AA0030F4 /* APReportViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000F4 /* APReportViewController.swift */; };
+		AA0030F5 /* ChapterEditorViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000F5 /* ChapterEditorViewController.swift */; };
+		AA0030F6 /* ResourceViewerViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000F6 /* ResourceViewerViewController.swift */; };
+		AA0030F7 /* ResourceEditorViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000F7 /* ResourceEditorViewController.swift */; };
+		AA0030F8 /* AuthModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000F8 /* AuthModels.swift */; };
+		AA0030F9 /* AnalyticsRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000F9 /* AnalyticsRepository.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AA000001 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		AA000002 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		AA000003 /* AppCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCoordinator.swift; sourceTree = "<group>"; };
+		AA000004 /* AuthCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthCoordinator.swift; sourceTree = "<group>"; };
+		AA000050 /* AnalyticsCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalyticsCoordinator.swift; sourceTree = "<group>"; };
+		AA000052 /* ClockInCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClockInCoordinator.swift; sourceTree = "<group>"; };
+		AA000053 /* ProcurementCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProcurementCoordinator.swift; sourceTree = "<group>"; };
+		AA000054 /* TrainingCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrainingCoordinator.swift; sourceTree = "<group>"; };
+		AA000060 /* HashingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HashingService.swift; sourceTree = "<group>"; };
+		AA000061 /* CryptoService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CryptoService.swift; sourceTree = "<group>"; };
+		AA000062 /* GeofenceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeofenceService.swift; sourceTree = "<group>"; };
+		AA000063 /* IPValidationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IPValidationService.swift; sourceTree = "<group>"; };
+		AA000064 /* TimeDriftService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeDriftService.swift; sourceTree = "<group>"; };
+		AA000065 /* TaggingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaggingService.swift; sourceTree = "<group>"; };
+		AA000066 /* BackgroundTaskManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackgroundTaskManager.swift; sourceTree = "<group>"; };
+		AA000067 /* AuditLogService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuditLogService.swift; sourceTree = "<group>"; };
+		AA000068 /* BiometricService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BiometricService.swift; sourceTree = "<group>"; };
+		AA000069 /* DeviceFingerprintService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceFingerprintService.swift; sourceTree = "<group>"; };
+		AA000070 /* KeychainService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainService.swift; sourceTree = "<group>"; };
+		AA000071 /* RealmManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RealmManager.swift; sourceTree = "<group>"; };
+		AA000072 /* BCryptService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BCryptService.swift; sourceTree = "<group>"; };
+		AA000006 /* AuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthService.swift; sourceTree = "<group>"; };
+		AA000011 /* SecurityQuestionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecurityQuestionService.swift; sourceTree = "<group>"; };
+		AA000014 /* SettlementService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettlementService.swift; sourceTree = "<group>"; };
+		AA000081 /* AnalyticsEventService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalyticsEventService.swift; sourceTree = "<group>"; };
+		AA000082 /* BackupService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackupService.swift; sourceTree = "<group>"; };
+		AA000083 /* CSVExporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CSVExporter.swift; sourceTree = "<group>"; };
+		AA000084 /* CSVImporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CSVImporter.swift; sourceTree = "<group>"; };
+		AA000085 /* DataDeletionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataDeletionService.swift; sourceTree = "<group>"; };
+		AA000086 /* FileManagerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileManagerService.swift; sourceTree = "<group>"; };
+		AA000087 /* ImportValidator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImportValidator.swift; sourceTree = "<group>"; };
+		AA000088 /* RestoreService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestoreService.swift; sourceTree = "<group>"; };
+		AA000089 /* StepUpValidator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StepUpValidator.swift; sourceTree = "<group>"; };
+		AA0000B0 /* AnalyticsEventRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalyticsEventRepository.swift; sourceTree = "<group>"; };
+		AA0000B1 /* ClockInRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClockInRepository.swift; sourceTree = "<group>"; };
+		AA0000B2 /* CourseRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourseRepository.swift; sourceTree = "<group>"; };
+		AA0000B3 /* PurchaseOrderRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PurchaseOrderRepository.swift; sourceTree = "<group>"; };
+		AA0000B4 /* ReceivingRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReceivingRepository.swift; sourceTree = "<group>"; };
+		AA0000B5 /* ReturnRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReturnRepository.swift; sourceTree = "<group>"; };
+		AA0000B6 /* SupplierRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupplierRepository.swift; sourceTree = "<group>"; };
+		AA000023 /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+		AA000026 /* AuditEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuditEntry.swift; sourceTree = "<group>"; };
+		AA000028 /* Site.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Site.swift; sourceTree = "<group>"; };
+		AA000090 /* AnalyticsEvent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalyticsEvent.swift; sourceTree = "<group>"; };
+		AA000091 /* BackupManifest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackupManifest.swift; sourceTree = "<group>"; };
+		AA000092 /* Chapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Chapter.swift; sourceTree = "<group>"; };
+		AA000093 /* ClockIn.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClockIn.swift; sourceTree = "<group>"; };
+		AA000094 /* Course.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Course.swift; sourceTree = "<group>"; };
+		AA000095 /* CourseVersion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourseVersion.swift; sourceTree = "<group>"; };
+		AA000096 /* CreditMemo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreditMemo.swift; sourceTree = "<group>"; };
+		AA000097 /* IPAllowlistEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IPAllowlistEntry.swift; sourceTree = "<group>"; };
+		AA000098 /* POLineItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = POLineItem.swift; sourceTree = "<group>"; };
+		AA000099 /* PurchaseOrder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PurchaseOrder.swift; sourceTree = "<group>"; };
+		AA0000A0 /* PurchaseReturn.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PurchaseReturn.swift; sourceTree = "<group>"; };
+		AA0000A1 /* PurchasingPlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PurchasingPlan.swift; sourceTree = "<group>"; };
+		AA0000A2 /* ReceivingRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReceivingRecord.swift; sourceTree = "<group>"; };
+		AA0000A3 /* Resource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Resource.swift; sourceTree = "<group>"; };
+		AA0000A4 /* ResourceProgress.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResourceProgress.swift; sourceTree = "<group>"; };
+		AA0000A5 /* SecurityQuestion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecurityQuestion.swift; sourceTree = "<group>"; };
+		AA0000A6 /* Session.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Session.swift; sourceTree = "<group>"; };
+		AA0000A7 /* SettlementRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettlementRecord.swift; sourceTree = "<group>"; };
+		AA0000A8 /* Supplier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Supplier.swift; sourceTree = "<group>"; };
+		AA0000A9 /* SystemConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemConfig.swift; sourceTree = "<group>"; };
+		AA0000AA /* TagDefinition.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TagDefinition.swift; sourceTree = "<group>"; };
+		AA0000C0 /* EmptyStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyStateView.swift; sourceTree = "<group>"; };
+		AA0000C1 /* ErrorBannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorBannerView.swift; sourceTree = "<group>"; };
+		AA0000C2 /* LoadingOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingOverlayView.swift; sourceTree = "<group>"; };
+		AA0000C3 /* MeridianNavigationController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeridianNavigationController.swift; sourceTree = "<group>"; };
+		AA0000C4 /* RiskBadgeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RiskBadgeView.swift; sourceTree = "<group>"; };
+		AA0000C5 /* StepUpAlertController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StepUpAlertController.swift; sourceTree = "<group>"; };
+		AA0000C6 /* TagFilterBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TagFilterBar.swift; sourceTree = "<group>"; };
+		AA0000D0 /* ForgotPasswordViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForgotPasswordViewController.swift; sourceTree = "<group>"; };
+		AA0000D1 /* LoginViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewController.swift; sourceTree = "<group>"; };
+		AA0000D2 /* RegisterViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterViewController.swift; sourceTree = "<group>"; };
+		AA0000D3 /* SplashViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashViewController.swift; sourceTree = "<group>"; };
+		AA0000D4 /* DashboardViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardViewController.swift; sourceTree = "<group>"; };
+		AA0000D5 /* ClockInHistoryViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClockInHistoryViewController.swift; sourceTree = "<group>"; };
+		AA0000D6 /* ClockInViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClockInViewController.swift; sourceTree = "<group>"; };
+		AA0000D7 /* ReviewQueueViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewQueueViewController.swift; sourceTree = "<group>"; };
+		AA0000D8 /* PODetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PODetailViewController.swift; sourceTree = "<group>"; };
+		AA0000D9 /* POListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = POListViewController.swift; sourceTree = "<group>"; };
+		AA0000DA /* SupplierDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupplierDetailViewController.swift; sourceTree = "<group>"; };
+		AA0000DB /* SupplierListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupplierListViewController.swift; sourceTree = "<group>"; };
+		AA0000DC /* SettingsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViewController.swift; sourceTree = "<group>"; };
+		AA0000DD /* UserManagementViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserManagementViewController.swift; sourceTree = "<group>"; };
+		AA0000DE /* CourseDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourseDetailViewController.swift; sourceTree = "<group>"; };
+		AA0000DF /* CourseEditorViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourseEditorViewController.swift; sourceTree = "<group>"; };
+		AA0000E0 /* CourseListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourseListViewController.swift; sourceTree = "<group>"; };
+		AA0000E1 /* DashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardViewModel.swift; sourceTree = "<group>"; };
+		AA0000E2 /* ForgotPasswordViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForgotPasswordViewModel.swift; sourceTree = "<group>"; };
+		AA0000E3 /* LoginViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewModel.swift; sourceTree = "<group>"; };
+		AA0000E4 /* RegisterViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterViewModel.swift; sourceTree = "<group>"; };
+		AA0000E5 /* ClockInViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClockInViewModel.swift; sourceTree = "<group>"; };
+		AA0000E6 /* ReviewQueueViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewQueueViewModel.swift; sourceTree = "<group>"; };
+		AA0000E7 /* POListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = POListViewModel.swift; sourceTree = "<group>"; };
+		AA0000E8 /* SupplierListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupplierListViewModel.swift; sourceTree = "<group>"; };
+		AA0000E9 /* CourseDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourseDetailViewModel.swift; sourceTree = "<group>"; };
+		AA0000EA /* CourseEditorViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourseEditorViewModel.swift; sourceTree = "<group>"; };
+		AA0000EB /* CourseListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourseListViewModel.swift; sourceTree = "<group>"; };
+		AA000038 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AA000039 /* MeridianOps.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MeridianOps.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA000040 /* MeridianOpsTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MeridianOpsTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA000051 /* AuthServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthServiceTests.swift; sourceTree = "<group>"; };
+		AA0000F0 /* CourseMetricsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourseMetricsViewController.swift; sourceTree = "<group>"; };
+		AA0000F1 /* ClockInDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClockInDetailViewController.swift; sourceTree = "<group>"; };
+		AA0000F2 /* ReceivingViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReceivingViewController.swift; sourceTree = "<group>"; };
+		AA0000F3 /* ReturnsListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReturnsListViewController.swift; sourceTree = "<group>"; };
+		AA0000F4 /* APReportViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APReportViewController.swift; sourceTree = "<group>"; };
+		AA0000F5 /* ChapterEditorViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChapterEditorViewController.swift; sourceTree = "<group>"; };
+		AA0000F6 /* ResourceViewerViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResourceViewerViewController.swift; sourceTree = "<group>"; };
+		AA0000F7 /* ResourceEditorViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResourceEditorViewController.swift; sourceTree = "<group>"; };
+		AA0000F8 /* AuthModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthModels.swift; sourceTree = "<group>"; };
+		AA0000F9 /* AnalyticsRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnalyticsRepository.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AA000300 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA000301 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AA000400 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AA000039 /* MeridianOps.app */,
+				AA000040 /* MeridianOpsTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AA000401 /* MeridianOps */ = {
+			isa = PBXGroup;
+			children = (
+				AA000001 /* AppDelegate.swift */,
+				AA000002 /* SceneDelegate.swift */,
+				AA000410 /* Coordinators */,
+				AA000422 /* Infrastructure */,
+				AA000411 /* Services */,
+				AA000412 /* Repositories */,
+				AA000413 /* Models */,
+				AA000423 /* Components */,
+				AA000414 /* ViewControllers */,
+				AA000415 /* ViewModels */,
+				AA000416 /* Resources */,
+			);
+			path = MeridianOps;
+			sourceTree = "<group>";
+		};
+		AA000410 /* Coordinators */ = {
+			isa = PBXGroup;
+			children = (
+				AA000003 /* AppCoordinator.swift */,
+				AA000004 /* AuthCoordinator.swift */,
+				AA000050 /* AnalyticsCoordinator.swift */,
+				AA000052 /* ClockInCoordinator.swift */,
+				AA000053 /* ProcurementCoordinator.swift */,
+				AA000054 /* TrainingCoordinator.swift */,
+			);
+			path = Coordinators;
+			sourceTree = "<group>";
+		};
+		AA000422 /* Infrastructure */ = {
+			isa = PBXGroup;
+			children = (
+				AA000060 /* HashingService.swift */,
+				AA000061 /* CryptoService.swift */,
+				AA000062 /* GeofenceService.swift */,
+				AA000063 /* IPValidationService.swift */,
+				AA000064 /* TimeDriftService.swift */,
+				AA000065 /* TaggingService.swift */,
+				AA000066 /* BackgroundTaskManager.swift */,
+				AA000067 /* AuditLogService.swift */,
+				AA000068 /* BiometricService.swift */,
+				AA000069 /* DeviceFingerprintService.swift */,
+				AA000070 /* KeychainService.swift */,
+				AA000071 /* RealmManager.swift */,
+				AA000072 /* BCryptService.swift */,
+			);
+			path = Infrastructure;
+			sourceTree = "<group>";
+		};
+		AA000411 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				AA000006 /* AuthService.swift */,
+				AA000011 /* SecurityQuestionService.swift */,
+				AA000014 /* SettlementService.swift */,
+				AA000081 /* AnalyticsEventService.swift */,
+				AA000082 /* BackupService.swift */,
+				AA000083 /* CSVExporter.swift */,
+				AA000084 /* CSVImporter.swift */,
+				AA000085 /* DataDeletionService.swift */,
+				AA000086 /* FileManagerService.swift */,
+				AA000087 /* ImportValidator.swift */,
+				AA000088 /* RestoreService.swift */,
+				AA000089 /* StepUpValidator.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		AA000412 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000B0 /* AnalyticsEventRepository.swift */,
+				AA0000B1 /* ClockInRepository.swift */,
+				AA0000B2 /* CourseRepository.swift */,
+				AA0000B3 /* PurchaseOrderRepository.swift */,
+				AA0000B4 /* ReceivingRepository.swift */,
+				AA0000B5 /* ReturnRepository.swift */,
+				AA0000B6 /* SupplierRepository.swift */,
+				AA0000F9 /* AnalyticsRepository.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		AA000413 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				AA000023 /* User.swift */,
+				AA000026 /* AuditEntry.swift */,
+				AA000028 /* Site.swift */,
+				AA000090 /* AnalyticsEvent.swift */,
+				AA000091 /* BackupManifest.swift */,
+				AA000092 /* Chapter.swift */,
+				AA000093 /* ClockIn.swift */,
+				AA000094 /* Course.swift */,
+				AA000095 /* CourseVersion.swift */,
+				AA000096 /* CreditMemo.swift */,
+				AA000097 /* IPAllowlistEntry.swift */,
+				AA000098 /* POLineItem.swift */,
+				AA000099 /* PurchaseOrder.swift */,
+				AA0000A0 /* PurchaseReturn.swift */,
+				AA0000A1 /* PurchasingPlan.swift */,
+				AA0000A2 /* ReceivingRecord.swift */,
+				AA0000A3 /* Resource.swift */,
+				AA0000A4 /* ResourceProgress.swift */,
+				AA0000A5 /* SecurityQuestion.swift */,
+				AA0000A6 /* Session.swift */,
+				AA0000A7 /* SettlementRecord.swift */,
+				AA0000A8 /* Supplier.swift */,
+				AA0000A9 /* SystemConfig.swift */,
+				AA0000AA /* TagDefinition.swift */,
+				AA0000F8 /* AuthModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		AA000423 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000C0 /* EmptyStateView.swift */,
+				AA0000C1 /* ErrorBannerView.swift */,
+				AA0000C2 /* LoadingOverlayView.swift */,
+				AA0000C3 /* MeridianNavigationController.swift */,
+				AA0000C4 /* RiskBadgeView.swift */,
+				AA0000C5 /* StepUpAlertController.swift */,
+				AA0000C6 /* TagFilterBar.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		AA000414 /* ViewControllers */ = {
+			isa = PBXGroup;
+			children = (
+				AA000440 /* Auth */,
+				AA000441 /* Analytics */,
+				AA000442 /* ClockIn */,
+				AA000443 /* Procurement */,
+				AA000444 /* Settings */,
+				AA000445 /* Training */,
+			);
+			path = ViewControllers;
+			sourceTree = "<group>";
+		};
+		AA000440 /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000D0 /* ForgotPasswordViewController.swift */,
+				AA0000D1 /* LoginViewController.swift */,
+				AA0000D2 /* RegisterViewController.swift */,
+				AA0000D3 /* SplashViewController.swift */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		AA000441 /* Analytics */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000D4 /* DashboardViewController.swift */,
+				AA0000F0 /* CourseMetricsViewController.swift */,
+			);
+			path = Analytics;
+			sourceTree = "<group>";
+		};
+		AA000442 /* ClockIn */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000D5 /* ClockInHistoryViewController.swift */,
+				AA0000D6 /* ClockInViewController.swift */,
+				AA0000D7 /* ReviewQueueViewController.swift */,
+				AA0000F1 /* ClockInDetailViewController.swift */,
+			);
+			path = ClockIn;
+			sourceTree = "<group>";
+		};
+		AA000443 /* Procurement */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000D8 /* PODetailViewController.swift */,
+				AA0000D9 /* POListViewController.swift */,
+				AA0000DA /* SupplierDetailViewController.swift */,
+				AA0000DB /* SupplierListViewController.swift */,
+				AA0000F2 /* ReceivingViewController.swift */,
+				AA0000F3 /* ReturnsListViewController.swift */,
+				AA0000F4 /* APReportViewController.swift */,
+			);
+			path = Procurement;
+			sourceTree = "<group>";
+		};
+		AA000444 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000DC /* SettingsViewController.swift */,
+				AA0000DD /* UserManagementViewController.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		AA000445 /* Training */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000DE /* CourseDetailViewController.swift */,
+				AA0000DF /* CourseEditorViewController.swift */,
+				AA0000E0 /* CourseListViewController.swift */,
+				AA0000F5 /* ChapterEditorViewController.swift */,
+				AA0000F6 /* ResourceViewerViewController.swift */,
+				AA0000F7 /* ResourceEditorViewController.swift */,
+			);
+			path = Training;
+			sourceTree = "<group>";
+		};
+		AA000415 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				AA000430 /* Analytics */,
+				AA000431 /* Auth */,
+				AA000432 /* ClockIn */,
+				AA000433 /* Procurement */,
+				AA000434 /* Training */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		AA000430 /* Analytics */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000E1 /* DashboardViewModel.swift */,
+			);
+			path = Analytics;
+			sourceTree = "<group>";
+		};
+		AA000431 /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000E2 /* ForgotPasswordViewModel.swift */,
+				AA0000E3 /* LoginViewModel.swift */,
+				AA0000E4 /* RegisterViewModel.swift */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		AA000432 /* ClockIn */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000E5 /* ClockInViewModel.swift */,
+				AA0000E6 /* ReviewQueueViewModel.swift */,
+			);
+			path = ClockIn;
+			sourceTree = "<group>";
+		};
+		AA000433 /* Procurement */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000E7 /* POListViewModel.swift */,
+				AA0000E8 /* SupplierListViewModel.swift */,
+			);
+			path = Procurement;
+			sourceTree = "<group>";
+		};
+		AA000434 /* Training */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000E9 /* CourseDetailViewModel.swift */,
+				AA0000EA /* CourseEditorViewModel.swift */,
+				AA0000EB /* CourseListViewModel.swift */,
+			);
+			path = Training;
+			sourceTree = "<group>";
+		};
+		AA000416 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				AA000038 /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		AA000420 /* MeridianOpsTests */ = {
+			isa = PBXGroup;
+			children = (
+				AA000051 /* AuthServiceTests.swift */,
+			);
+			path = MeridianOpsTests;
+			sourceTree = "<group>";
+		};
+		AA000500 = {
+			isa = PBXGroup;
+			children = (
+				AA000401 /* MeridianOps */,
+				AA000420 /* MeridianOpsTests */,
+				AA000400 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AA000600 /* MeridianOps */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA000700 /* Build configuration list for PBXNativeTarget "MeridianOps" */;
+			buildPhases = (
+				AA000800 /* Sources */,
+				AA000300 /* Frameworks */,
+				AA000900 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MeridianOps;
+			packageProductDependencies = (
+				AA000A00 /* RealmSwift */,
+				AA000A01 /* RxSwift */,
+				AA000A02 /* RxCocoa */,
+			);
+			productName = MeridianOps;
+			productReference = AA000039 /* MeridianOps.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AA000601 /* MeridianOpsTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA000701 /* Build configuration list for PBXNativeTarget "MeridianOpsTests" */;
+			buildPhases = (
+				AA000801 /* Sources */,
+				AA000301 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AA000B00 /* PBXTargetDependency */,
+			);
+			name = MeridianOpsTests;
+			productName = MeridianOpsTests;
+			productReference = AA000040 /* MeridianOpsTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AA000F00 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					AA000600 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					AA000601 = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = AA000600;
+					};
+				};
+			};
+			buildConfigurationList = AA000702 /* Build configuration list for PBXProject "MeridianOps" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AA000500;
+			packageReferences = (
+				AA000C00 /* XCRemoteSwiftPackageReference "realm-swift" */,
+				AA000C01 /* XCRemoteSwiftPackageReference "RxSwift" */,
+			);
+			productRefGroup = AA000400 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AA000600 /* MeridianOps */,
+				AA000601 /* MeridianOpsTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AA000900 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AA000800 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA000101 /* AppDelegate.swift in Sources */,
+				AA000102 /* SceneDelegate.swift in Sources */,
+				AA000103 /* AppCoordinator.swift in Sources */,
+				AA000104 /* AuthCoordinator.swift in Sources */,
+				AA002050 /* AnalyticsCoordinator.swift in Sources */,
+				AA002052 /* ClockInCoordinator.swift in Sources */,
+				AA002053 /* ProcurementCoordinator.swift in Sources */,
+				AA002054 /* TrainingCoordinator.swift in Sources */,
+				AA002060 /* HashingService.swift in Sources */,
+				AA002061 /* CryptoService.swift in Sources */,
+				AA002062 /* GeofenceService.swift in Sources */,
+				AA002063 /* IPValidationService.swift in Sources */,
+				AA002064 /* TimeDriftService.swift in Sources */,
+				AA002065 /* TaggingService.swift in Sources */,
+				AA002066 /* BackgroundTaskManager.swift in Sources */,
+				AA002067 /* AuditLogService.swift in Sources */,
+				AA002068 /* BiometricService.swift in Sources */,
+				AA002069 /* DeviceFingerprintService.swift in Sources */,
+				AA002070 /* KeychainService.swift in Sources */,
+				AA002071 /* RealmManager.swift in Sources */,
+				AA002072 /* BCryptService.swift in Sources */,
+				AA000106 /* AuthService.swift in Sources */,
+				AA000111 /* SecurityQuestionService.swift in Sources */,
+				AA000114 /* SettlementService.swift in Sources */,
+				AA002081 /* AnalyticsEventService.swift in Sources */,
+				AA002082 /* BackupService.swift in Sources */,
+				AA002083 /* CSVExporter.swift in Sources */,
+				AA002084 /* CSVImporter.swift in Sources */,
+				AA002085 /* DataDeletionService.swift in Sources */,
+				AA002086 /* FileManagerService.swift in Sources */,
+				AA002087 /* ImportValidator.swift in Sources */,
+				AA002088 /* RestoreService.swift in Sources */,
+				AA002089 /* StepUpValidator.swift in Sources */,
+				AA0020B0 /* AnalyticsEventRepository.swift in Sources */,
+				AA0020B1 /* ClockInRepository.swift in Sources */,
+				AA0020B2 /* CourseRepository.swift in Sources */,
+				AA0020B3 /* PurchaseOrderRepository.swift in Sources */,
+				AA0020B4 /* ReceivingRepository.swift in Sources */,
+				AA0020B5 /* ReturnRepository.swift in Sources */,
+				AA0020B6 /* SupplierRepository.swift in Sources */,
+				AA000123 /* User.swift in Sources */,
+				AA000126 /* AuditEntry.swift in Sources */,
+				AA000128 /* Site.swift in Sources */,
+				AA002090 /* AnalyticsEvent.swift in Sources */,
+				AA002091 /* BackupManifest.swift in Sources */,
+				AA002092 /* Chapter.swift in Sources */,
+				AA002093 /* ClockIn.swift in Sources */,
+				AA002094 /* Course.swift in Sources */,
+				AA002095 /* CourseVersion.swift in Sources */,
+				AA002096 /* CreditMemo.swift in Sources */,
+				AA002097 /* IPAllowlistEntry.swift in Sources */,
+				AA002098 /* POLineItem.swift in Sources */,
+				AA002099 /* PurchaseOrder.swift in Sources */,
+				AA0020A0 /* PurchaseReturn.swift in Sources */,
+				AA0020A1 /* PurchasingPlan.swift in Sources */,
+				AA0020A2 /* ReceivingRecord.swift in Sources */,
+				AA0020A3 /* Resource.swift in Sources */,
+				AA0020A4 /* ResourceProgress.swift in Sources */,
+				AA0020A5 /* SecurityQuestion.swift in Sources */,
+				AA0020A6 /* Session.swift in Sources */,
+				AA0020A7 /* SettlementRecord.swift in Sources */,
+				AA0020A8 /* Supplier.swift in Sources */,
+				AA0020A9 /* SystemConfig.swift in Sources */,
+				AA0020AA /* TagDefinition.swift in Sources */,
+				AA0020C0 /* EmptyStateView.swift in Sources */,
+				AA0020C1 /* ErrorBannerView.swift in Sources */,
+				AA0020C2 /* LoadingOverlayView.swift in Sources */,
+				AA0020C3 /* MeridianNavigationController.swift in Sources */,
+				AA0020C4 /* RiskBadgeView.swift in Sources */,
+				AA0020C5 /* StepUpAlertController.swift in Sources */,
+				AA0020C6 /* TagFilterBar.swift in Sources */,
+				AA0020D0 /* ForgotPasswordViewController.swift in Sources */,
+				AA0020D1 /* LoginViewController.swift in Sources */,
+				AA0020D2 /* RegisterViewController.swift in Sources */,
+				AA0020D3 /* SplashViewController.swift in Sources */,
+				AA0020D4 /* DashboardViewController.swift in Sources */,
+				AA0020D5 /* ClockInHistoryViewController.swift in Sources */,
+				AA0020D6 /* ClockInViewController.swift in Sources */,
+				AA0020D7 /* ReviewQueueViewController.swift in Sources */,
+				AA0020D8 /* PODetailViewController.swift in Sources */,
+				AA0020D9 /* POListViewController.swift in Sources */,
+				AA0020DA /* SupplierDetailViewController.swift in Sources */,
+				AA0020DB /* SupplierListViewController.swift in Sources */,
+				AA0020DC /* SettingsViewController.swift in Sources */,
+				AA0020DD /* UserManagementViewController.swift in Sources */,
+				AA0020DE /* CourseDetailViewController.swift in Sources */,
+				AA0020DF /* CourseEditorViewController.swift in Sources */,
+				AA0020E0 /* CourseListViewController.swift in Sources */,
+				AA0020E1 /* DashboardViewModel.swift in Sources */,
+				AA0020E2 /* ForgotPasswordViewModel.swift in Sources */,
+				AA0020E3 /* LoginViewModel.swift in Sources */,
+				AA0020E4 /* RegisterViewModel.swift in Sources */,
+				AA0020E5 /* ClockInViewModel.swift in Sources */,
+				AA0020E6 /* ReviewQueueViewModel.swift in Sources */,
+				AA0020E7 /* POListViewModel.swift in Sources */,
+				AA0020E8 /* SupplierListViewModel.swift in Sources */,
+				AA0020E9 /* CourseDetailViewModel.swift in Sources */,
+				AA0020EA /* CourseEditorViewModel.swift in Sources */,
+				AA0020EB /* CourseListViewModel.swift in Sources */,
+				AA0030F0 /* CourseMetricsViewController.swift in Sources */,
+				AA0030F1 /* ClockInDetailViewController.swift in Sources */,
+				AA0030F2 /* ReceivingViewController.swift in Sources */,
+				AA0030F3 /* ReturnsListViewController.swift in Sources */,
+				AA0030F4 /* APReportViewController.swift in Sources */,
+				AA0030F5 /* ChapterEditorViewController.swift in Sources */,
+				AA0030F6 /* ResourceViewerViewController.swift in Sources */,
+				AA0030F7 /* ResourceEditorViewController.swift in Sources */,
+				AA0030F8 /* AuthModels.swift in Sources */,
+				AA0030F9 /* AnalyticsRepository.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA000801 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA000201 /* AuthServiceTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AA000B00 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AA000600 /* MeridianOps */;
+			targetProxy = AA000B01 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXContainerItemProxy section */
+		AA000B01 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AA000F00 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AA000600;
+			remoteInfo = MeridianOps;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin XCBuildConfiguration section */
+		AA000710 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_CYCLE = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		AA000711 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_CYCLE = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AA000720 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MeridianOps/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.meridianops.app";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AA000721 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MeridianOps/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.meridianops.app";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		AA000730 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.meridianops.app.tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MeridianOps.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MeridianOps";
+			};
+			name = Debug;
+		};
+		AA000731 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.meridianops.app.tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MeridianOps.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MeridianOps";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AA000700 /* Build configuration list for PBXNativeTarget "MeridianOps" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA000720 /* Debug */,
+				AA000721 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA000701 /* Build configuration list for PBXNativeTarget "MeridianOpsTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA000730 /* Debug */,
+				AA000731 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA000702 /* Build configuration list for PBXProject "MeridianOps" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA000710 /* Debug */,
+				AA000711 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		AA000C00 /* XCRemoteSwiftPackageReference "realm-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/realm/realm-swift.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 10.46.0;
+			};
+		};
+		AA000C01 /* XCRemoteSwiftPackageReference "RxSwift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/ReactiveX/RxSwift.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.6.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		AA000A00 /* RealmSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA000C00 /* XCRemoteSwiftPackageReference "realm-swift" */;
+			productName = RealmSwift;
+		};
+		AA000A01 /* RxSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA000C01 /* XCRemoteSwiftPackageReference "RxSwift" */;
+			productName = RxSwift;
+		};
+		AA000A02 /* RxCocoa */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA000C01 /* XCRemoteSwiftPackageReference "RxSwift" */;
+			productName = RxCocoa;
+		};
+/* End XCSwiftPackageProductDependency section */
+
+	};
+	rootObject = AA000F00 /* Project object */;
+}
