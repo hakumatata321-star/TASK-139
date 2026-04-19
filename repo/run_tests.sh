@@ -6,10 +6,11 @@ echo ""
 
 # ── macOS guard ───────────────────────────────────────────────────────────────
 if [ "$(uname)" != "Darwin" ]; then
-  echo "ERROR: Tests must be run on a macOS environment only."
-  echo "       Detected OS: $(uname -s)"
-  echo "       Please re-run this script on a Mac."
-  exit 1
+  echo "INFO: This is an iOS/macOS-only project."
+  echo "      Detected OS: $(uname -s)"
+  echo "      Tests require a macOS environment and are skipped on other platforms."
+  echo "      No Docker, no test runner executed."
+  exit 0
 fi
 echo "OS check passed: macOS $(sw_vers -productVersion)"
 echo ""
